@@ -1,0 +1,60 @@
+# Supermarket Billing & Inventory System
+
+### Data Structures and Algorithms (DSA) Project in Python
+
+A complete **console-based** Supermarket Billing and Inventory Management System developed in **Python**.  
+This project demonstrates practical implementation of core DSA concepts such as **Linked List**, **Searching**, and **Sorting**.
+
+---
+
+## Project Title
+**Supermarket Billing & Inventory System**
+
+---
+
+## Objective
+To design and implement a user-friendly, menu-driven console application that efficiently manages supermarket inventory and generates customer bills using Linked List, Searching, and Sorting techniques in Python.
+
+---
+
+## DSA Concepts Used
+
+| Concept                        | Implementation in Project                                      |
+|--------------------------------|----------------------------------------------------------------|
+| **Singly Linked List**         | Dynamic storage of all products in inventory                   |
+| **Searching**                  | Linear Search by Product ID and by Product Name                |
+| **Sorting**                    | Bubble Sort (by Price, Name, and Quantity)                     |
+| **Dynamic Memory Management**  | Node creation and deletion using Python objects                |
+
+---
+
+## Features
+
+### 1. Inventory Management
+- Add new products to the inventory
+- Display complete inventory in tabular format
+- Update product price and quantity
+- Delete products from inventory
+- Search products by name (case-insensitive)
+
+### 2. Sorting Features
+- Sort inventory by **Price** (Low → High)
+- Sort inventory by **Name** (A → Z)
+- Sort inventory by **Quantity** (Low → High)
+
+### 3. Billing System
+- Generate customer bill
+- Automatic stock deduction after purchase
+- Real-time total amount calculation
+- Displays customer name on the bill
+
+### 4. User Experience
+- Fully interactive menu-driven interface
+- Clear screen support (Windows & Linux/macOS)
+- Input validation and error handling
+- Sample products pre-loaded for easy testing
+- Clean and modular Object-Oriented design
+
+---
+
+## Menu Options
